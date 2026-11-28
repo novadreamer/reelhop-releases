@@ -1,6 +1,8 @@
-# Pop Out Player: helper app
+# ReelHop: helper app
 
-Pop Out Player is a browser extension that plays the video you're watching (or a whole playlist) in a desktop
+Formerly **Pop Out Player**.
+
+ReelHop is a browser extension that plays the video you're watching (or a whole playlist) in a desktop
 player: **mpv**, **PotPlayer**, **MPC-BE** or **MPC-HC**. Hover over a video or thumbnail and press **▶**.
 
 This page hosts the **helper app** the extension needs. Browsers aren't allowed to start programs themselves, so the
@@ -20,10 +22,10 @@ the store: see [Load the extension in developer mode](#load-the-extension-in-dev
 
 The extension's setup page notices the helper by itself within a couple of seconds, with no browser restart.
 
-To remove it, uninstall **Pop Out Player Helper** in Windows **Settings → Apps**.
+To remove it, uninstall **ReelHop Helper** in Windows **Settings → Apps**.
 
 ## Load the extension in developer mode (optional)
-Most people should install Pop Out Player from the Chrome Web Store, which keeps it updated. If you'd rather load it
+Most people should install ReelHop from the Chrome Web Store, which keeps it updated. If you'd rather load it
 yourself (to try a version before it reaches the store, or to keep an older one):
 1. **[Download PopOutPlayerExtension.zip](https://github.com/novadreamer/pop-out-player-releases/releases/latest/download/PopOutPlayerExtension.zip)**
    (the latest version; earlier versions are under [Releases](https://github.com/novadreamer/pop-out-player-releases/releases)).
@@ -82,7 +84,7 @@ Changes apply the next time you click Play.
   fallback.
 - **The player opens but the video doesn't play**: open the same page address directly in the player. If it fails
   there too, update yt-dlp or check the player's setup: [Player setup](PLAYER-SETUP.md).
-- **"… is still open"**: Pop Out Player plays one player at a time; close the player it opened first.
+- **"… is still open"**: ReelHop plays one player at a time; close the player it opened first.
 - **A video doesn't continue where you left off**: check that **Continue where you left off** is on in the popup and
   that the helper is 3.10 or newer. Videos shorter than 30 seconds, live streams, and a video you watched for less
   than 5 seconds aren't remembered.
