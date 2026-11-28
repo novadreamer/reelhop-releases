@@ -1,6 +1,6 @@
 # Setting up the players
 
-Pop Out Player hands each player the **page address** of a video (for example `https://www.youtube.com/watch?v=…`),
+ReelHop hands each player the **page address** of a video (for example `https://www.youtube.com/watch?v=…`),
 exactly as if you had pasted it in. The player then needs a helper that turns a page address into the actual video
 stream. For almost every player that helper is **yt-dlp**, and for YouTube yt-dlp in turn needs **Deno** (a
 JavaScript runtime it uses to read YouTube's player code).
@@ -78,7 +78,7 @@ Setup:
    the program folder; it is replaced on updates.
 
 Other PotPlayer notes:
-- `PotPlayerMini64.exe` is often marked "Run as administrator". Pop Out Player starts it normally for that one
+- `PotPlayerMini64.exe` is often marked "Run as administrator". ReelHop starts it normally for that one
   launch instead (no setting is changed), so no permission prompt appears.
 - Several videos are handed over as a PotPlayer playlist file (`.dpl`, with titles), saved in
   `%LOCALAPPDATA%\mpv-in-browser\playlists` (the 20 newest are kept).
@@ -95,11 +95,11 @@ Other PotPlayer notes:
   `C:\Program Files (x86)\K-Lite Codec Pack\MPC-HC64\` for the K-Lite copy).
 - In **Options → Advanced**, `UseYDL` must be `true` (the default). `YDLMaxHeight` sets the highest quality it
   picks.
-- Pop Out Player finds MPC-HC in its usual standalone and K-Lite locations. If it is somewhere else, use **Choose…**
+- ReelHop finds MPC-HC in its usual standalone and K-Lite locations. If it is somewhere else, use **Choose…**
   on the setup page; the settings file is the fallback.
 
 ## Checking a player on its own
-If a video will not play from Pop Out Player, paste the same page address into the player directly (in most players,
+If a video will not play from ReelHop, paste the same page address into the player directly (in most players,
 **Open → Open URL**, or `Ctrl+U`). If it fails there too, the problem is the player's yt-dlp setup above, not the
 extension. Remember that DRM-protected (copy-protected) video from paid streaming services cannot play in any of
 these players.
