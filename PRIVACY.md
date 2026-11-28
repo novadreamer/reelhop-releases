@@ -1,8 +1,8 @@
-# Privacy Policy: Pop Out Player
+# Privacy Policy: ReelHop
 
-_Last updated: 25 November 2026_
+_Last updated: 28 November 2026_
 
-Pop Out Player is a browser extension, with a small helper program on your PC, that opens online videos in a video
+ReelHop (formerly Pop Out Player) is a browser extension, with a small helper program on your PC, that opens online videos in a video
 player installed on your own computer. This policy explains what it touches. In short: **it collects nothing, sends
 nothing to the developer or anyone else, and keeps everything on your computer.**
 
@@ -25,7 +25,7 @@ video's ▶ button passes that video's page address to the helper on the same co
 yt-dlp to look the video up on its site, the same request mpv makes when you click Play. The answer is kept for up to
 an hour in the helper's folder under `%LOCALAPPDATA%\mpv-in-browser\prefetch`; switch this off in the popup.
 
-When mpv is chosen, Pop Out Player also notices video stream addresses that the page's own player loads (only addresses,
+When mpv is chosen, ReelHop also notices video stream addresses that the page's own player loads (only addresses,
 read from the browser's list of what the page downloaded). They stay in the browser's session memory for that tab and
 are passed only to mpv on your computer when you click Play; YouTube is not touched, and you can turn this off in the
 popup.
