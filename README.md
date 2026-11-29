@@ -13,7 +13,7 @@ Each release also offers the extension itself, for anyone who'd rather load it i
 the store: see [Load the extension in developer mode](#load-the-extension-in-developer-mode-optional).
 
 ## Install the helper
-1. **[Download PopOutPlayerHelperSetup.exe](https://github.com/novadreamer/reelhop-releases/releases/latest/download/PopOutPlayerHelperSetup.exe)**
+1. **[Download ReelHopHelperSetup.exe](https://github.com/novadreamer/reelhop-releases/releases/latest/download/ReelHopHelperSetup.exe)**
    (Windows 10 and 11).
 2. Run it. It installs for your Windows user only (no administrator rights needed) and registers itself with
    Chrome, Edge, Brave, Chromium and Vivaldi.
@@ -27,7 +27,7 @@ To remove it, uninstall **ReelHop Helper** in Windows **Settings → Apps**.
 ## Load the extension in developer mode (optional)
 Most people should install ReelHop from the Chrome Web Store, which keeps it updated. If you'd rather load it
 yourself (to try a version before it reaches the store, or to keep an older one):
-1. **[Download PopOutPlayerExtension.zip](https://github.com/novadreamer/reelhop-releases/releases/latest/download/PopOutPlayerExtension.zip)**
+1. **[Download ReelHopExtension.zip](https://github.com/novadreamer/reelhop-releases/releases/latest/download/ReelHopExtension.zip)**
    (the latest version; earlier versions are under [Releases](https://github.com/novadreamer/reelhop-releases/releases)).
 2. Extract it into a folder you'll keep (the browser loads the extension from that folder every time it starts).
 3. Open `chrome://extensions` (`edge://extensions`, `brave://extensions`, …), turn on **Developer mode**, click
