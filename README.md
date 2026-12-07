@@ -5,6 +5,8 @@ Formerly **Pop Out Player**.
 ReelHop is a browser extension that plays the video you're watching (or a whole playlist) in a desktop
 player: **mpv**, **PotPlayer**, **MPC-BE** or **MPC-HC**. Hover over a video or thumbnail and press **▶**.
 
+**[Get ReelHop from the Chrome Web Store](https://chromewebstore.google.com/detail/reelhop/amdjkcpkpgcdgknmbfcmffidchiihbbi)** (Chrome, Edge, Brave and other Chromium browsers).
+
 This page hosts the **helper app** the extension needs. Browsers aren't allowed to start programs themselves, so the
 small helper does that for them. It's needed for mpv, MPC-BE, MPC-HC, playlists, faster opening and continuing
 videos where you left off. PotPlayer also has a basic mode that works without it.
@@ -25,7 +27,7 @@ The extension's setup page notices the helper by itself within a couple of secon
 To remove it, uninstall **ReelHop Helper** in Windows **Settings → Apps**.
 
 ## Load the extension in developer mode (optional)
-Most people should install ReelHop from the Chrome Web Store, which keeps it updated. If you'd rather load it
+Most people should install ReelHop from the [Chrome Web Store](https://chromewebstore.google.com/detail/reelhop/amdjkcpkpgcdgknmbfcmffidchiihbbi), which keeps it updated. If you'd rather load it
 yourself (to try a version before it reaches the store, or to keep an older one):
 1. **[Download ReelHopExtension.zip](https://github.com/novadreamer/reelhop-releases/releases/latest/download/ReelHopExtension.zip)**
    (the latest version; earlier versions are under [Releases](https://github.com/novadreamer/reelhop-releases/releases)).
