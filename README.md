@@ -42,6 +42,14 @@ The helper doesn't include a player or yt-dlp (the tool players use to open YouT
 recent MPC-BE installers and PotPlayer's yt-dlp extension come with it; for anything else see
 **[Player setup](PLAYER-SETUP.md)**.
 
+## New in 3.10.1
+An extension-only update; helper 3.10 stays current.
+- **Continue where you left off works from thumbnails too**, including with middle-click. A video is now recognised
+  even when the thumbnail link and the video page differ slightly: tracking parts such as `?utm_…`, a trailing `/`,
+  `www.` or not, or the extra parts some sites add to the page address. Positions saved by 3.10.0 still count.
+- **Reorder videos in My Playlists**: drag a video by its **⠿** grip to move it within its playlist, or focus the grip
+  and press **↑** / **↓**. The new order is also the order the playlist plays in.
+
 ## Continue where you left off, and video quality
 Both are new in 3.10 and set in the extension's toolbar popup. They need helper 3.10 or newer; with an older helper
 the popup asks you to update it.
